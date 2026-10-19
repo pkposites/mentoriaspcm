@@ -28,7 +28,9 @@
       dupla: "https://pay.kiwify.com.br/12x3RTL"
     },
     PRICE: { individual: 347, dupla: 594 }, // dupla = 2 x R$ 297
-    LEAD_FORM: false     // true = pede nome e WhatsApp antes do checkout; false = vai direto para a Kiwify
+    LEAD_FORM: false,    // true = pede nome e WhatsApp antes; false = vai direto
+    DESTINO: "whatsapp", // "whatsapp" = botões abrem o WhatsApp; "checkout" = botões levam para a Kiwify
+    WHATSAPP: "5521975977492"
   };
 </script>
 
@@ -209,7 +211,7 @@
   }
   .btn:hover { background-position: 100% 0; transform: translateY(-2px); }
   .btn:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
-  .btn svg { width: 18px; height: 18px; transition: transform .2s; }
+  .btn svg { width: 18px; height: 18px; flex: none; transition: transform .2s; }
   .btn:hover svg { transform: translateX(4px); }
   .btn--ghost { background: transparent; border: 1.5px solid rgba(255,255,255,.28); box-shadow: none; }
   .btn--ghost:hover { border-color: #fff; background: rgba(255,255,255,.06); }
@@ -649,7 +651,7 @@
           <li>Prática com desafio real</li>
           <li>Correções dos especialistas PraCima</li>
         </ul>
-        <a class="btn btn--ghost btn--block" href="https://pay.kiwify.com.br/su0F0XV" data-checkout="individual">Quero minha vaga individual</a>
+        <a class="btn btn--ghost btn--block" href="https://wa.me/5521975977492" data-checkout="individual"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 001.8-1.2 2.2 2.2 0 00.1-1.3c0-.1-.2-.2-.4-.3z"/></svg>Quero minha vaga individual</a>
       </article>
 
       <article class="card price featured reveal">
@@ -663,13 +665,14 @@
           <li>Ideal para quem quer aprender e evoluir junto</li>
           <li>R$ 50 de economia por pessoa</li>
         </ul>
-        <a class="btn btn--block" href="https://pay.kiwify.com.br/12x3RTL" data-checkout="dupla">Quero garantir 2 vagas</a>
+        <a class="btn btn--block" href="https://wa.me/5521975977492" data-checkout="dupla"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 001.8-1.2 2.2 2.2 0 00.1-1.3c0-.1-.2-.2-.4-.3z"/></svg>Quero garantir 2 vagas</a>
       </article>
     </div>
 
-    <p class="pricing-note reveal">Parcelamento disponível no checkout, conforme as condições da plataforma.</p>
+    <p class="pricing-note reveal">Clique na opção escolhida e fale com a nossa equipe no WhatsApp: tiramos suas dúvidas e enviamos o link de pagamento. Parcelamento disponível.</p>
     <div class="secure">
       <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg>Pagamento seguro via Kiwify</span>
+      <span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="width:16px;height:16px"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 001.8-1.2 2.2 2.2 0 00.1-1.3c0-.1-.2-.2-.4-.3z"/></svg>Atendimento pelo WhatsApp</span>
       <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>Cartão e Pix</span>
     </div>
   </div>
@@ -688,7 +691,7 @@
       <details class="reveal"><summary>A mentoria é online ou presencial?</summary><p>É uma imersão presencial: um dia inteiro de prática, correção e aplicação, no dia 8 de novembro (domingo).</p></details>
       <details class="reveal"><summary>Onde vai ser?</summary><p>No Auditório Rossi, em Duque de Caxias (RJ). <a href="https://www.google.com/maps/search/?api=1&amp;query=Audit%C3%B3rio+Rossi+Duque+de+Caxias+RJ" target="_blank" rel="noopener" style="color:#1fc3ef;text-decoration:underline">Ver no mapa</a>.</p></details>
       <details class="reveal"><summary>Como funciona a inscrição em dupla?</summary><p>Na inscrição em dupla o valor fica R$ 297 por pessoa. É ideal para o dono da empresa levar um colaborador, ou para duas pessoas que querem aprender juntas.</p></details>
-      <details class="reveal"><summary>Posso parcelar?</summary><p>Sim. O parcelamento está disponível no checkout, conforme as condições da plataforma de pagamento.</p></details>
+      <details class="reveal"><summary>Posso parcelar?</summary><p>Sim. O parcelamento está disponível no pagamento, conforme as condições da plataforma. Fale com a nossa equipe no WhatsApp para ver as opções.</p></details>
       <details class="reveal"><summary>Sou videomaker. Vale a pena para mim?</summary><p>Vale. Saber editar não é dominar o processo inteiro. Você aprofunda roteiro, hook, captação, luz, áudio, direção e estratégia com quem aplica esse processo todos os dias na PraCima Company.</p></details>
     </div>
   </div>
@@ -759,9 +762,71 @@
       return u.toString();
     } catch (e) { return url; }
   }
+
+  /* ---------- Origem da visita (vai na mensagem do WhatsApp) ---------- */
+  function detectOrigin() {
+    try { var saved = sessionStorage.getItem('pc_origin'); if (saved) return JSON.parse(saved); } catch (e) {}
+    var src = (params.get('utm_source') || '').toLowerCase();
+    var med = (params.get('utm_medium') || '').toLowerCase();
+    var ua = navigator.userAgent || '';
+    var ref = '';
+    try { ref = document.referrer ? new URL(document.referrer).hostname : ''; } catch (e) {}
+    if (ref === location.hostname) ref = '';
+    var names = [
+      [/^(ig|insta|instagram)/, 'Instagram'], [/^(fb|face|facebook|meta)/, 'Facebook'],
+      [/google|^gads/, 'Google'], [/youtube|^yt$/, 'YouTube'], [/tiktok/, 'TikTok'],
+      [/whats|wpp|^zap/, 'WhatsApp'], [/mail/, 'e-mail']
+    ];
+    var name = '';
+    if (src) { names.forEach(function (n) { if (!name && n[0].test(src)) name = n[1]; }); if (!name) name = params.get('utm_source'); }
+    if (!name && /Instagram/i.test(ua)) name = 'Instagram';
+    if (!name && /FBAN|FBAV|FB_IAB/i.test(ua)) name = 'Facebook';
+    if (!name && ref) {
+      if (/instagram\.com$/.test(ref)) name = 'Instagram';
+      else if (/(facebook\.com|fb\.com|fb\.me)$/.test(ref)) name = 'Facebook';
+      else if (/google\./.test(ref)) name = 'Google';
+      else if (/(whatsapp\.com|wa\.me)$/.test(ref)) name = 'WhatsApp';
+      else if (/youtube\.com$/.test(ref)) name = 'YouTube';
+      else if (/tiktok\.com$/.test(ref)) name = 'TikTok';
+      else name = ref.replace(/^www\./, '');
+    }
+    if (!name && params.get('gclid')) name = 'Google';
+    if (!name && params.get('fbclid')) name = 'Facebook/Instagram';
+    var paid = /cpc|ppc|paid|ads|anuncio|trafego|cpm/.test(med) || !!params.get('gclid') || !!params.get('ad_id');
+    var o = { name: name || '', paid: paid, campaign: params.get('utm_campaign') || params.get('campaign_name') || '' };
+    try { sessionStorage.setItem('pc_origin', JSON.stringify(o)); } catch (e) {}
+    return o;
+  }
+  var origin = detectOrigin();
+  var PLANS = {
+    individual: { label: 'Individual', price: 'R$ 347', sheet: 'Individual (R$ 347)' },
+    dupla: { label: 'em Dupla', price: 'R$ 297 por pessoa', sheet: 'Dupla (R$ 297/pessoa)' }
+  };
+  function originText() {
+    if (!origin.name) return 'Encontrei a página da Mentoria Videomaker PraCima';
+    return 'Vim ' + (origin.paid ? 'de um anúncio no ' : 'pelo ') + origin.name + ', passei pela página da Mentoria Videomaker PraCima';
+  }
+  function whatsappUrl(plan) {
+    var p = PLANS[plan] || PLANS.individual;
+    var msg = 'Olá! ' + originText() + ' e gostaria de saber mais sobre a mentoria. ' +
+      'Tenho interesse no ingresso ' + p.label + ' (' + p.price + ').';
+    return 'https://wa.me/' + cfg.WHATSAPP + '?text=' + encodeURIComponent(msg);
+  }
+  function originSheet() {
+    return (origin.name || 'Direto') + (origin.paid ? ' (anúncio)' : '') + (origin.campaign ? ' · ' + origin.campaign : '');
+  }
+
   document.querySelectorAll('[data-checkout]').forEach(function (a) {
     var plan = a.getAttribute('data-checkout');
-    a.href = withParams(cfg.CHECKOUT[plan] || a.href);
+    a.href = cfg.DESTINO === 'whatsapp' ? whatsappUrl(plan) : withParams(cfg.CHECKOUT[plan] || a.href);
+    /* respostas que o Lead Hub grava na planilha junto com o clique no WhatsApp */
+    function answers() {
+      if (window.LeadHub && cfg.DESTINO === 'whatsapp') {
+        try { LeadHub.set({ 'Plano': (PLANS[plan] || {}).sheet, 'Origem': originSheet() }); } catch (e) {}
+      }
+    }
+    a.addEventListener('pointerdown', answers);
+    a.addEventListener('focus', answers);
   });
 
   /* ---------- Evento de LEAD (com nome e WhatsApp) ---------- */
@@ -777,7 +842,7 @@
     if (!contact) {
       if (window.fbq && cfg.META_PIXEL_ID) fbq('track', 'Lead', data, { eventID: eventID });
       window.sendCapi('Lead', eventID, data);
-      if (window.clarity) { clarity('set', 'plano', plan); clarity('event', 'lead_checkout'); }
+      if (window.clarity) { clarity('set', 'plano', plan); clarity('event', cfg.DESTINO === 'whatsapp' ? 'lead_whatsapp' : 'lead_checkout'); }
       window.dataLayer.push({ event: 'generate_lead', lead_plan: plan, value: value, currency: 'BRL', event_id: eventID, checkout_url: checkoutUrl });
       return;
     }
@@ -845,7 +910,7 @@
     a.addEventListener('click', function (e) {
       var plan = a.getAttribute('data-checkout');
       if (cfg.LEAD_FORM) { e.preventDefault(); return openModal(plan, a.href); }
-      /* Direto para a Kiwify: marca o Lead e segue (nova aba não precisa esperar) */
+      /* Direto (WhatsApp ou Kiwify): marca o Lead e segue. O Lead Hub já acrescentou o código à mensagem. */
       trackLead(plan, null, a.href);
       if (e.metaKey || e.ctrlKey || e.shiftKey || a.target === '_blank') return;
       e.preventDefault();
